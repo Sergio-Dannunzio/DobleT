@@ -13,8 +13,8 @@ export default function MainLayout() {
       <AnnouncementBar />
       <Header cartCount={cartCount} />
 
-      {/* top padding: 32px (announcement) + 80px (header) = 112px */}
-      <main className="pb-16 md:pb-0" style={{ paddingTop: '112px' }}>
+      {/* top padding: 80px (header height) */}
+      <main className="pb-16 md:pb-0" style={{ paddingTop: '80px' }}>
         <Outlet />
       </main>
 

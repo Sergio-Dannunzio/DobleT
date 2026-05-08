@@ -10,10 +10,10 @@ export default function App() {
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<HomePage />} />
-          <Route path="/shop" element={<ShopPage />} />
-          <Route path="/ppe" element={<ShopPage />} />
+          <Route path="/hombres" element={<ShopPage />} />
+          <Route path="/mujeres" element={<ShopPage />} />
+          <Route path="/equipamiento" element={<ShopPage />} />
           <Route path="/categoria/:slug" element={<ShopPage />} />
-          <Route path="/categorias" element={<ShopPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>

@@ -1,7 +1,6 @@
 const items = [
-  { icon: 'local_shipping',   label: 'Envíos a todo el país' },
+  { icon: 'local_shipping',   label: 'Envíos a todo Tandil' },
   { icon: 'currency_exchange', label: '30 días para cambios' },
-  { icon: 'credit_card',      label: 'Cuotas sin interés' },
   { icon: 'verified',         label: 'Calidad IRAM' },
 ]
 
@@ -15,7 +14,7 @@ export default function TrustBar() {
       }}
     >
       <div
-        className="mx-auto px-12 grid grid-cols-2 md:grid-cols-4 gap-8"
+        className="mx-auto px-12 grid grid-cols-3 gap-8"
         style={{ maxWidth: 'var(--spacing-container-max)' }}
       >
         {items.map(({ icon, label }) => (
