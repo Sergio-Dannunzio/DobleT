@@ -1,0 +1,83 @@
+# DobleT — Guía de Contexto de Sesión
+
+## Descripción del Proyecto
+
+**DobleT** es un e-commerce argentino de indumentaria técnica de trabajo y ropa variada.
+Slogan: "Vestí tu oficio. Rendí más."
+Mercado objetivo: profesionales y trabajadores de rubros como construcción, gastronomía, logística, industria, etc.
+
+## Stack Tecnológico
+
+- **Frontend:** React + Tailwind CSS
+- **Backend:** PHP + Laravel (API REST)
+- **Base de datos:** MySQL
+- **Diseño:** Sistema de diseño propio en `/DobleT/DESIGN.md`, prototipo HTML en `/DobleT/code.html`
+
+## Estructura del Proyecto (planificada)
+
+```
+/DobleT
+  /frontend          ← Aplicación React
+  /backend           ← API Laravel
+  DESIGN.md          ← Sistema de diseño (colores, tipografía, componentes)
+  code.html          ← Prototipo HTML de referencia visual
+  dev.txt            ← Este archivo (contexto de sesión)
+  /generales
+    plan-web.txt     ← Plan de implementación detallado
+```
+
+## Instrucciones para el Inicio de Sesión
+
+Seguí este orden al inicio de **cada sesión**:
+
+1. Leer este archivo (`dev.txt`) para recordar el contexto general del proyecto.
+2. Leer `/generales/plan-web.txt` para ver el plan de implementación y la fase actual.
+3. Revisar el historial de sesiones al final de este archivo para saber en qué punto se está trabajando.
+4. Hacer un escaneo rápido de los directorios `/frontend` y `/backend` (si ya existen) para verificar que el estado del código coincide con lo documentado en el historial.
+5. Responder con: *"Listo para continuar. Indicame qué trabajamos hoy."*
+
+## Sistema de Diseño (resumen)
+
+- **Colores principales:** Negro (#000000) como `primary`, Naranja Técnico (#974900 / #fd974e) como `secondary`
+- **Tipografías:** Archivo Narrow (titulares), Inter (cuerpo), Geist (etiquetas técnicas)
+- **Estética:** Industrial, bordes sharp (0px radius), sin sombras suaves, contraste alto
+- **Grid:** 12 columnas, máx 1440px, margen 48px
+- **Componentes clave:** Botones con hover mecánico (inversión inmediata de colores), badges rectangulares, cards con borde sin relleno
+
+## Características del E-commerce
+
+- Catálogo de productos organizado por categoría/rubro (Construcción, Gastronomía, etc.)
+- Categoría PPE (Equipos de Protección Personal)
+- Carrito de compras
+- Checkout con pagos en cuotas sin interés
+- Registro y login de usuarios
+- Panel de administración (gestión de productos, pedidos, stock)
+- B2B: módulo de pedidos de uniformes corporativos
+- Envíos a todo el país (Argentina); envío gratis en compras superiores a $150.000
+- 30 días para cambios y devoluciones
+- Guía de talles
+- Calidad certificada IRAM
+
+## Consideraciones Técnicas
+
+- La API Laravel expone endpoints REST consumidos por el frontend React.
+- El frontend usa Tailwind CSS con el config customizado del sistema de diseño (ver `code.html` para referencia de clases).
+- Zona horaria: America/Argentina/Buenos_Aires.
+- Moneda: Pesos Argentinos (ARS).
+- Idioma: Español (Argentina).
+- Al implementar, ser crítico con el plan: si algo necesita ajuste o definición, preguntar antes de implementar.
+
+## Normas de Trabajo
+
+- Cada vez que se realice un cambio o funcionalidad, agregar una entrada al historial de este archivo con formato:
+  `AAAA/MM/DD HH:MM:SS - Descripción del cambio`
+- Siempre usar la fecha y hora actual del sistema para los registros.
+- Revisar DESIGN.md antes de implementar cualquier componente visual nuevo.
+- No implementar features fuera del alcance planificado sin confirmación.
+
+---
+
+## Historial de Sesiones y Cambios
+
+2026/05/08 - Inicio del proyecto DobleT. Se reformuló dev.txt y plan-web.txt desde el proyecto anterior (CodeIgniter/Vue/React Native) al nuevo stack React + Laravel. Se documentó el sistema de diseño y la estructura planificada del e-commerce.
+2026/05/08 - Se creó el proyecto frontend con Vite + React en /frontend. Instaladas dependencias: Tailwind CSS v4, react-router-dom, axios, zustand, @tanstack/react-query. Estructura de carpetas: components/layout, components/sections, layouts, pages, hooks, store, services, utils. Componentes implementados: AnnouncementBar, Header (con menú mobile), Footer, BottomNav, MainLayout. Secciones del Home: Hero, TrustBar, CategoriesGrid (6 categorías). Páginas: HomePage, ShopPage (placeholder), NotFoundPage. Design tokens cargados en index.css via @theme de Tailwind v4. Build de producción exitoso.

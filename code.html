@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Doble T - Vestí tu oficio. Rendí más.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Geist:wght@100..900&family=Inter:wght@100..900&display=swap');
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined.fill {
+      font-variation-settings: 'FILL' 1;
+    }
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+    }
+    .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+  </style>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"on-secondary-fixed": "#311300", "surface-variant": "#e2e2e2", "on-primary-fixed": "#1c1b1b", "error-container": "#ffdad6", "tertiary-container": "#1b1b1b", "on-primary-fixed-variant": "#474746", "surface-container-low": "#f3f3f4", "surface-container-high": "#e8e8e8", "on-surface-variant": "#444748", "outline-variant": "#c4c7c7", "on-primary-container": "#858383", surface: "#f9f9f9", "inverse-on-surface": "#f0f1f1", "surface-bright": "#f9f9f9", "on-error-container": "#93000a", background: "#f9f9f9", secondary: "#974900", "inverse-surface": "#2f3131", "on-secondary": "#ffffff", "on-tertiary-container": "#848484", tertiary: "#000000", "surface-tint": "#5f5e5e", "surface-container": "#eeeeee", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#474747", "surface-container-lowest": "#ffffff", "secondary-container": "#fd974e", "tertiary-fixed-dim": "#c6c6c6", "primary-container": "#1c1b1b", "surface-dim": "#dadada", "on-primary": "#ffffff", "surface-container-highest": "#e2e2e2", "on-secondary-fixed-variant": "#733600", "primary-fixed-dim": "#c8c6c5", "on-secondary-container": "#6e3300", primary: "#000000", "on-surface": "#1a1c1c", "tertiary-fixed": "#e2e2e2", "on-background": "#1a1c1c", "on-error": "#ffffff", "on-tertiary-fixed": "#1b1b1b", error: "#ba1a1a", "secondary-fixed-dim": "#ffb687", "secondary-fixed": "#ffdbc7", "inverse-primary": "#c8c6c5", outline: "#747878", "primary-fixed": "#e5e2e1"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {"section-gap": "120px", "container-max": "1440px", gutter: "24px", margin: "48px", base: "8px"}, fontFamily: {"body-md": ["Inter"], h1: ["Archivo Narrow"], h2: ["Archivo Narrow"], "body-lg": ["Inter"], "button-text": ["Archivo Narrow"], h3: ["Archivo Narrow"], "technical-label": ["Geist"]}, fontSize: {"body-md": ["16px", {lineHeight: "1.5", fontWeight: "400"}], h1: ["80px", {lineHeight: "1.0", letterSpacing: "-0.04em", fontWeight: "700"}], h2: ["48px", {lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700"}], "body-lg": ["18px", {lineHeight: "1.6", fontWeight: "400"}], "button-text": ["16px", {lineHeight: "1.0", letterSpacing: "0.04em", fontWeight: "700"}], h3: ["24px", {lineHeight: "1.2", letterSpacing: "0.01em", fontWeight: "600"}], "technical-label": ["12px", {lineHeight: "1.0", letterSpacing: "0.08em", fontWeight: "600"}]}}}};</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased pt-[104px] pb-16 md:pb-0">
+<!-- 1. ANNOUNCEMENT BAR -->
+<div class="fixed top-0 w-full z-50 bg-primary text-on-primary font-technical-label text-technical-label py-2 px-margin text-center tracking-widest uppercase border-b border-on-primary-fixed-variant">
+    Envío gratis en compras superiores a $150.000
+  </div>
+<!-- 2. HEADER -->
+<header class="fixed top-8 w-full z-40 bg-primary dark:bg-primary text-on-primary dark:text-on-primary docked full-width border-b-2 border-on-primary-fixed-variant border-b-2 border-on-primary-fixed-variant bg-primary flat no shadows">
+<div class="flex justify-between items-center w-full px-margin h-20 max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<button class="md:hidden p-2 -ml-2 text-on-primary dark:text-on-primary opacity-80 hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<a class="font-h2 text-h2 font-bold tracking-tighter text-on-primary" href="#">Doble T</a>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-secondary dark:text-secondary-fixed border-b-2 border-secondary py-2 font-button-text text-button-text hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0" href="#">Shop</a>
+<a class="text-on-primary dark:text-on-primary opacity-80 py-2 font-button-text text-button-text hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0" href="#">PPE</a>
+<a class="text-on-primary dark:text-on-primary opacity-80 py-2 font-button-text text-button-text hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0" href="#">Categories</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-primary dark:text-on-primary opacity-80 hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="hidden md:block p-2 text-on-primary dark:text-on-primary opacity-80 hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="p-2 text-on-primary dark:text-on-primary opacity-80 hover:bg-on-primary-fixed-variant hover:text-secondary transition-colors duration-0 relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 bg-secondary text-on-secondary font-technical-label text-[10px] w-4 h-4 flex items-center justify-center rounded-full leading-none">2</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- 3. HERO -->
+<section class="relative h-[707px] min-h-[600px] w-full bg-tertiary flex items-end">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60" data-alt="A gritty, high-contrast editorial photograph of a construction worker in heavy-duty technical workwear standing on a bustling industrial site. The worker is looking confidently off-camera, wearing a reinforced high-visibility jacket and sturdy work boots. The lighting is dramatic, emphasizing the textures of the dirt, concrete, and durable fabric. The overall mood is robust, professional, and utilitarian, utilizing deep blacks, charcoal greys, and stark whites, fitting a modern industrial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkTKbF1hELlVslHYOvPhHnguR1Bxp2fl9FIvss2iX2MrvW5r3wy_pR1vk7XZGeiNsrWrtKY2JbBWYQ-tHtxNWazZKmxqNPRvczBFM-9tnf-1O8CrmbYqea0JNJhTlk49_ufjY9xc2W2Q24fgtsLUq7p4iCpVcbl_lar2-1oqmcuIRuSHmWVryfLyuIIz2VXnoEOrnD5CfTmSnFTZ77MY00MWaIRHdIqXMmaXQfG7QiJFZletvfiMsNzUq1I1SXoJJxR2jjF7UoHDk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin pb-16 md:pb-24">
+<div class="max-w-2xl">
+<h1 class="font-h1 text-h1 text-on-primary mb-6 uppercase">Vestí tu oficio.<br/>Rendí más.</h1>
+<p class="font-body-lg text-body-lg text-on-primary/80 mb-8 max-w-lg">Indumentaria técnica desarrollada para resistir los entornos más exigentes. Máxima durabilidad, confort estructural y protección certificada.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-secondary text-on-secondary font-button-text text-button-text uppercase hover:bg-on-secondary hover:text-secondary transition-none border-2 border-secondary hover:border-on-secondary" href="#">
+              Ver Ropa de Trabajo
+            </a>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-transparent text-on-primary font-button-text text-button-text uppercase border-2 border-on-primary hover:bg-on-primary hover:text-primary transition-none" href="#">
+              Conocé el sistema
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. TRUST BAR -->
+<section class="bg-surface-container-low border-b-2 border-primary py-8">
+<div class="max-w-container-max mx-auto px-margin">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-[32px] text-primary">local_shipping</span>
+<span class="font-technical-label text-technical-label text-on-surface uppercase">Envíos a todo el país</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-[32px] text-primary">currency_exchange</span>
+<span class="font-technical-label text-technical-label text-on-surface uppercase">30 días para cambios</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-[32px] text-primary">credit_card</span>
+<span class="font-technical-label text-technical-label text-on-surface uppercase">Cuotas sin interés</span>
+</div>
+<div class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-[32px] text-primary">verified</span>
+<span class="font-technical-label text-technical-label text-on-surface uppercase">Calidad IRAM</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. CATEGORIES BY JOB -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin">
+<div class="flex justify-between items-end mb-12">
+<h2 class="font-h2 text-h2 text-primary uppercase">Elegí tu<br/>territorio</h2>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-gutter">
+<a class="group relative aspect-square bg-surface border-2 border-primary overflow-hidden flex items-end p-6" href="#">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500" data-alt="A rugged construction site scene focused on scaffolding and concrete textures, shot in a high-contrast industrial style. The image highlights heavy-duty workwear elements like hard hats and reinforced jackets. The mood is gritty and professional, utilizing deep shadows and stark highlights to emphasize durability and technical excellence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0Do5CbUOBm-4lh5KRta01lskxfQuipT8RcxVKBXW2INXNHjF8hdruBAtBeW-12PLoHKmnOLFyX1eWrYQoizs04jBIwd-Bqlo2pB66pCO9dL1mPlk8IpOoKXPOYV11I3HasT6Fg2T9-pEm8vMPxLmAC_wFE6eHVCDXdd0WEx7vbbsVbqowgplwG1rUDQMIVsv3j0IjWwmxuPeeVQBbgS4bBdm-krjZ2v6sTpN-bUYYnCa2HeQOZsv89Wy0JKj2AcxUeY2xvIYVByw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="relative z-10 w-full flex justify-between items-center border-b-2 border-on-primary pb-2">
+<span class="font-h3 text-h3 text-on-primary uppercase">Construcción</span>
+<span class="material-symbols-outlined text-on-primary">arrow_forward</span>
+</div>
+</a>
+<a class="group relative aspect-square bg-surface border-2 border-primary overflow-hidden flex items-end p-6" href="#">
+<img class="absolute inset-0 w-full h-full object-cover grayscale opacity-80 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-500" data-alt="A close-up shot of a professional chef working in a high-paced, modern commercial kitchen. The chef is wearing a clean, white technical chef's coat with reinforced stitching, showing focus and precision. The lighting is bright and sterile, contrasting with the dark stainless steel equipment. The visual style is crisp and utilitarian." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3TmclW_b5hjz-xSj7FtEwtEm80QU8kb2wWgZhkRGhPhPZc_ktbQOVll1WJfwZvCumkj6ldwBdrGzYZQjZqOxWSzvtkaElPp1kSKUOU2RJypnlBPxP7ALvi98oHTNDWqWsdQxlUh7P6DNseTE2j6t4U2U1nb3wYEF2Dq5jOy2gQHGDtVqbAk36FIPYN-QzIHcVOul7hEC0CMfd-XQJRUsoyrGQvtAeeZl7YgqDESQs_yinf56TuaxTWZenuBJyT8kls_3UdfDAXxk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="relative z-10 w-full flex justify-between items-center border-b-2 border-on-primary pb-2">
+<span class="font-h3 text-h3 text-on-primary uppercase">Gastronomía</span>
+<span class="material-symbols-outlined text-on-primary">arrow_forward</span>
+</div>
+</a>
+<!-- ... add other categories similarly to complete the 6 ... -->
+</div>
+</section>
+</main>
+<!-- 16. FOOTER -->
+<footer class="bg-primary dark:bg-on-primary-fixed text-on-primary dark:text-on-primary w-full border-t-4 border-secondary border-t-4 border-secondary bg-primary flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin py-section-gap max-w-container-max mx-auto">
+<div>
+<h4 class="font-h2 text-h2 text-on-primary mb-6">Doble T</h4>
+<p class="font-body-md text-body-md text-surface-variant opacity-70 mb-8">Indumentaria técnica para el profesional moderno.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-primary">shield</span>
+<span class="material-symbols-outlined text-on-primary">verified_user</span>
+</div>
+</div>
+<div>
+<h5 class="font-button-text text-button-text uppercase mb-6 text-on-primary">Company</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Nosotros</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">B2B Uniformes</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Sustentabilidad</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-button-text text-button-text uppercase mb-6 text-on-primary">Help</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Envíos y Entregas</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Cambios y Devoluciones</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Guía de Talles</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-button-text text-button-text uppercase mb-6 text-on-primary">Categories</h5>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Workwear</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">Footwear</a></li>
+<li><a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors" href="#">PPE</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t-2 border-on-primary-fixed-variant">
+<div class="px-margin py-6 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="font-technical-label text-technical-label text-surface-variant opacity-70 uppercase">© 2024 DOBLE T INDUSTRIAL. ALL RIGHTS RESERVED.</span>
+<div class="flex gap-4">
+<a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors text-sm" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-surface-variant opacity-70 hover:text-on-primary hover:opacity-100 transition-colors text-sm" href="#">Privacy Policy</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- 17. FLOATING ELEMENTS -->
+<div class="fixed bottom-20 md:bottom-8 right-8 z-50 flex flex-col gap-4">
+<button class="w-14 h-14 bg-secondary text-on-secondary rounded-none shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] border-2 border-primary flex items-center justify-center hover:bg-surface hover:text-secondary transition-none">
+<span class="material-symbols-outlined fill text-3xl">chat</span>
+</button>
+</div>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface dark:bg-inverse-surface text-primary dark:text-primary-fixed fixed bottom-0 left-0 w-full z-50 border-t-2 border-primary bg-surface flat no shadows flex justify-around items-center h-16">
+<a class="flex flex-col items-center justify-center bg-secondary text-on-secondary py-2 px-4 rounded-none h-full w-full" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-technical-label text-technical-label mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface py-2 px-4 h-full w-full hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined">security</span>
+<span class="font-technical-label text-technical-label mt-1">PPE</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface py-2 px-4 h-full w-full hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-technical-label text-technical-label mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface py-2 px-4 h-full w-full hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-technical-label text-technical-label mt-1">Account</span>
+</a>
+</nav>
+</body></html>
