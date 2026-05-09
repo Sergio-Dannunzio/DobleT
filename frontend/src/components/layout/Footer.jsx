@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import logo from '../../assets/brand/logo.jpg'
 
 const links = {
@@ -35,13 +34,13 @@ export default function Footer() {
       >
         {/* Brand */}
         <div>
-          <Link to="/" style={{ display: 'inline-block', marginBottom: '24px' }}>
+          <span style={{ display: 'inline-block', marginBottom: '24px' }}>
             <img
               src={logo}
               alt="Distribuidora Doble T"
               style={{ height: '80px', width: '80px', objectFit: 'cover', borderRadius: '50%', display: 'block' }}
             />
-          </Link>
+          </span>
           <p
             className="mb-8 opacity-70"
             style={{
@@ -77,18 +76,16 @@ export default function Footer() {
             <ul className="space-y-4 list-none p-0 m-0">
               {items.map(({ to, label }) => (
                 <li key={to}>
-                  <Link
-                    to={to}
-                    className="opacity-70 hover:opacity-100 transition-opacity"
+                  <span
+                    className="opacity-70"
                     style={{
                       fontFamily: 'var(--font-inter)',
                       fontSize: '16px',
                       color: 'var(--color-surface-variant)',
-                      textDecoration: 'none',
                     }}
                   >
                     {label}
-                  </Link>
+                  </span>
                 </li>
               ))}
             </ul>
@@ -119,14 +116,13 @@ export default function Footer() {
           </span>
           <div className="flex gap-4">
             {['Términos y Condiciones', 'Política de Privacidad'].map((t) => (
-              <a
+              <span
                 key={t}
-                href="#"
-                className="opacity-70 hover:opacity-100 transition-opacity text-sm"
-                style={{ color: 'var(--color-surface-variant)', textDecoration: 'none' }}
+                className="opacity-70 text-sm"
+                style={{ color: 'var(--color-surface-variant)' }}
               >
                 {t}
-              </a>
+              </span>
             ))}
           </div>
         </div>

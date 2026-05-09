@@ -1,149 +1,20 @@
 import { useRef, useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { PRODUCTS } from '../../data/products'
 
-// Borcego PVC
-import botinImg03 from '../../assets/productos/calzado/botin-trabajo-pvc/botin-trabajo-pvc-03.jpg'
-import botinImg04 from '../../assets/productos/calzado/botin-trabajo-pvc/botin-trabajo-pvc-04.jpg'
-import botinImg05 from '../../assets/productos/calzado/botin-trabajo-pvc/botin-trabajo-pvc-05.jpg'
-
-// Bombacha Grafa Mensual
-import bombachaImg01 from '../../assets/productos/pantalon/bombacha-grafa-mensual/bombacha-grafa-mensual-01.jpg'
-import bombachaImg03 from '../../assets/productos/pantalon/bombacha-grafa-mensual/bombacha-grafa-mensual-03.jpg'
-import bombachaImg04 from '../../assets/productos/pantalon/bombacha-grafa-mensual/bombacha-grafa-mensual-04.jpg'
-import bombachaImg05 from '../../assets/productos/pantalon/bombacha-grafa-mensual/bombacha-grafa-mensual-05.jpg'
-
-// Botín Trabajo Cuero
-import cueroImg01 from '../../assets/productos/calzado/botin-trabajo-cuero/botin-trabajo-cuero-01.jpg'
-import cueroImg02 from '../../assets/productos/calzado/botin-trabajo-cuero/botin-trabajo-cuero-02.jpg'
-import cueroImg03 from '../../assets/productos/calzado/botin-trabajo-cuero/botin-trabajo-cuero-03.jpg'
-
-// Pantalón Cargo
-import cargoImg01 from '../../assets/productos/pantalon/pantalon-cargo/pantalon-cargo-01.jpg'
-import cargoImg02 from '../../assets/productos/pantalon/pantalon-cargo/pantalon-cargo-02.jpg'
-
-// Puma Urbano
-import pumaImg01 from '../../assets/productos/calzado/puma-urbano/puma-urbano-01.jpg'
-import pumaImg02 from '../../assets/productos/calzado/puma-urbano/puma-urbano-02.jpg'
-
-// Bota Adulto
-import botaImg01 from '../../assets/productos/calzado/bota-adulto/bota-adulto.jpg'
-import botaImg02 from '../../assets/productos/calzado/bota-adulto/bota-adulto-02.jpg'
-
-// Deportiva NB
-import nbImg01 from '../../assets/productos/calzado/deportiva-nb/deportiva-nb-01.jpg'
-import nbImg02 from '../../assets/productos/calzado/deportiva-nb/deportiva-nb-02.jpg'
-
-const PRODUCTS = [
-  {
-    id: 1,
-    slug: 'borcego-pvc-bochin',
-    name: 'Borcego Usos Múltiples',
-    price: 0,
-    badge: 'NUEVO',
-    feature: 'PUNTERA NYLON · SUELA TRV',
-    rating: null,
-    colors: [
-      { hex: '#1a1a1a', img: botinImg04 },
-      { hex: '#3d4a2e', img: botinImg05 },
-      { hex: '#6b3a2a', img: botinImg03 },
-    ],
-    extraColors: 0,
-    img: botinImg04,
-  },
-  {
-    id: 2,
-    slug: 'bombacha-grafa-mensual',
-    name: 'Bombacha de Grafa Mensual',
-    price: 0,
-    badge: null,
-    feature: 'GRAFA · TIRO ALTO',
-    rating: null,
-    colors: [
-      { hex: '#1a1a2e', img: bombachaImg05 },
-      { hex: '#6b4c3b', img: bombachaImg03 },
-      { hex: '#c4a882', img: bombachaImg04 },
-    ],
-    extraColors: 0,
-    img: bombachaImg01,
-  },
-  {
-    id: 3,
-    slug: 'botin-trabajo-cuero',
-    name: 'Botín de Trabajo Cuero',
-    price: 0,
-    badge: null,
-    feature: 'CUERO GENUINO · SUELA TR',
-    rating: null,
-    colors: [
-      { hex: '#1a1a1a', img: cueroImg01 },
-      { hex: '#2a2a2a', img: cueroImg02 },
-      { hex: '#1c1c1c', img: cueroImg03 },
-    ],
-    extraColors: 0,
-    img: cueroImg02,
-  },
-  {
-    id: 4,
-    slug: 'pantalon-cargo',
-    name: 'Pantalón Cargo',
-    price: 0,
-    badge: null,
-    feature: 'MULTI-BOLSILLOS · REFORZADO',
-    rating: null,
-    colors: [
-      { hex: '#1a1a1a', img: cargoImg02 },
-      { hex: '#5a4a2a', img: cargoImg01 },
-      { hex: '#4a5a3a', img: cargoImg01 },
-    ],
-    extraColors: 0,
-    img: cargoImg01,
-  },
-  {
-    id: 5,
-    slug: 'puma-urbano',
-    name: 'Puma Urbano',
-    price: 0,
-    badge: 'NUEVO',
-    feature: 'SUELA EVA · LIVIANA',
-    rating: null,
-    colors: [
-      { hex: '#1a1a1a', img: pumaImg01 },
-      { hex: '#5a6a7a', img: pumaImg02 },
-    ],
-    extraColors: 0,
-    img: pumaImg01,
-  },
-  {
-    id: 6,
-    slug: 'bota-adulto',
-    name: 'Bota de Lluvia Adulto',
-    price: 0,
-    badge: null,
-    feature: 'PVC · IMPERMEABLE',
-    rating: null,
-    colors: [
-      { hex: '#1a1a1a', img: botaImg01 },
-      { hex: '#1a3a5c', img: botaImg02 },
-    ],
-    extraColors: 0,
-    img: botaImg01,
-  },
-  {
-    id: 7,
-    slug: 'deportiva-nb',
-    name: 'Deportiva NB',
-    price: 0,
-    badge: null,
-    feature: 'CUERO · SUELA BLANCA',
-    rating: null,
-    colors: [
-      { hex: '#6a6a6a', img: nbImg01 },
-      { hex: '#1a1a1a', img: nbImg02 },
-    ],
-    extraColors: 0,
-    img: nbImg01,
-  },
+const FEATURED_SLUGS = [
+  'combo-pantalon-botin',
+  'borcego-pvc-bochin',
+  'bombacha-grafa-mensual',
+  'remera-manga-larga',
+  'campera-abrigo',
+  'pantalon-peluche',
+  'bota-adulto',
+  'zapatilla-deportiva-dama',
+  'botin-futbol',
 ]
+
+const CAROUSEL_PRODUCTS = FEATURED_SLUGS.map(slug => PRODUCTS.find(p => p.slug === slug)).filter(Boolean)
 
 const CARD_WIDTH_PX = 300
 const GAP_PX = 16
@@ -151,9 +22,9 @@ const CLONE = 4 // items cloned at each end
 
 // Track: [last 4, ...all, first 4]  — index starts at CLONE
 const CLONED_ITEMS = [
-  ...PRODUCTS.slice(-CLONE).map(p => ({ ...p, id: `pre-${p.id}` })),
-  ...PRODUCTS,
-  ...PRODUCTS.slice(0, CLONE).map(p => ({ ...p, id: `post-${p.id}` })),
+  ...CAROUSEL_PRODUCTS.slice(-CLONE).map(p => ({ ...p, id: `pre-${p.id}` })),
+  ...CAROUSEL_PRODUCTS,
+  ...CAROUSEL_PRODUCTS.slice(0, CLONE).map(p => ({ ...p, id: `post-${p.id}` })),
 ]
 
 export default function ProductCarousel() {
@@ -162,7 +33,7 @@ export default function ProductCarousel() {
   const sliding = useRef(false)
 
   // Real index for progress bar (0-based within PRODUCTS)
-  const realIndex = (index - CLONE + PRODUCTS.length) % PRODUCTS.length
+  const realIndex = (index - CLONE + CAROUSEL_PRODUCTS.length) % CAROUSEL_PRODUCTS.length
 
   function slide(dir) {
     if (sliding.current) return
@@ -176,10 +47,10 @@ export default function ProductCarousel() {
     const timer = setTimeout(() => {
       if (index < CLONE) {
         setAnimated(false)
-        setIndex(index + PRODUCTS.length)
-      } else if (index >= CLONE + PRODUCTS.length) {
+        setIndex(index + CAROUSEL_PRODUCTS.length)
+      } else if (index >= CLONE + CAROUSEL_PRODUCTS.length) {
         setAnimated(false)
-        setIndex(index - PRODUCTS.length)
+        setIndex(index - CAROUSEL_PRODUCTS.length)
       }
       sliding.current = false
     }, 350)
@@ -268,7 +139,7 @@ export default function ProductCarousel() {
               left: 0,
               top: 0,
               height: '100%',
-              width: `${((realIndex + 1) / PRODUCTS.length) * 100}%`,
+              width: `${((realIndex + 1) / CAROUSEL_PRODUCTS.length) * 100}%`,
               backgroundColor: 'var(--color-primary)',
               transition: 'width 0.35s ease',
             }}

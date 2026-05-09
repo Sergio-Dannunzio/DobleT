@@ -1,4 +1,9 @@
-import { Link } from 'react-router-dom'
+function scrollToDestacados() {
+  const el = document.getElementById('destacados')
+  if (!el) return
+  const top = el.getBoundingClientRect().top + window.scrollY - 70
+  window.scrollTo({ top, behavior: 'smooth' })
+}
 
 const heroBg = 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80'
 
@@ -62,8 +67,8 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link
-              to="/shop"
+            <button
+              onClick={scrollToDestacados}
               className="inline-flex items-center justify-center px-8 py-4 uppercase border-2"
               style={{
                 fontFamily: 'var(--font-archivo)',
@@ -73,7 +78,7 @@ export default function Hero() {
                 backgroundColor: 'var(--color-secondary-container)',
                 color: 'var(--color-on-secondary)',
                 borderColor: 'var(--color-secondary-container)',
-                textDecoration: 'none',
+                cursor: 'pointer',
                 transition: 'none',
               }}
               onMouseEnter={(e) => {
@@ -86,33 +91,7 @@ export default function Hero() {
               }}
             >
               Ver Ropa de Trabajo
-            </Link>
-
-            <Link
-              to="/categorias"
-              className="inline-flex items-center justify-center px-8 py-4 uppercase border-2"
-              style={{
-                fontFamily: 'var(--font-archivo)',
-                fontSize: '16px',
-                fontWeight: '700',
-                letterSpacing: '0.04em',
-                backgroundColor: 'transparent',
-                color: 'var(--color-on-primary)',
-                borderColor: 'var(--color-on-primary)',
-                textDecoration: 'none',
-                transition: 'none',
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.backgroundColor = 'var(--color-on-primary)'
-                e.currentTarget.style.color = 'var(--color-primary)'
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = 'transparent'
-                e.currentTarget.style.color = 'var(--color-on-primary)'
-              }}
-            >
-              Ver Categorías
-            </Link>
+            </button>
           </div>
         </div>
       </div>

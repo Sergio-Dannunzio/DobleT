@@ -9,10 +9,10 @@ const NAV_ITEMS = [
       {
         title: 'Ropa',
         links: [
-          { to: '/hombres/pantalones',  label: 'Pantalones' },
-          { to: '/hombres/camisas',     label: 'Camisas y Remeras' },
-          { to: '/hombres/camperas',    label: 'Camperas y Buzos' },
-          { to: '/hombres/mameluco',    label: 'Mamelucos' },
+          { to: '/hombres/pantalones',    label: 'Pantalones' },
+          { to: '/hombres/remera',        label: 'Camisas y Remeras' },
+          { to: '/hombres/camperas-buzos', label: 'Camperas y Buzos' },
+          { to: '/hombres/mameluco',      label: 'Mamelucos' },
         ],
       },
       {
@@ -20,7 +20,7 @@ const NAV_ITEMS = [
         links: [
           { to: '/hombres/botines',     label: 'Botines de Seguridad' },
           { to: '/hombres/botas',       label: 'Botas' },
-          { to: '/hombres/zapatillas',  label: 'Zapatillas' },
+          { to: '/hombres/calzados',  label: 'Calzados' },
         ],
       },
     ],
@@ -29,42 +29,9 @@ const NAV_ITEMS = [
     label: 'MUJERES',
     groups: [
       {
-        title: 'Ropa',
+        title: 'Mujer',
         links: [
-          { to: '/mujeres/pantalones',  label: 'Pantalones' },
-          { to: '/mujeres/camisas',     label: 'Camisas y Remeras' },
-          { to: '/mujeres/camperas',    label: 'Camperas y Buzos' },
-          { to: '/mujeres/delantales',  label: 'Delantales' },
-        ],
-      },
-      {
-        title: 'Calzado',
-        links: [
-          { to: '/mujeres/botines',     label: 'Botines de Seguridad' },
-          { to: '/mujeres/botas',       label: 'Botas' },
-          { to: '/mujeres/zapatillas',  label: 'Zapatillas' },
-        ],
-      },
-    ],
-  },
-  {
-    label: 'EQUIPAMIENTO',
-    groups: [
-      {
-        title: 'Protección',
-        links: [
-          { to: '/equipamiento/cascos',        label: 'Cascos' },
-          { to: '/equipamiento/guantes',       label: 'Guantes' },
-          { to: '/equipamiento/lentes',        label: 'Lentes de Seguridad' },
-          { to: '/equipamiento/auditiva',      label: 'Protección Auditiva' },
-        ],
-      },
-      {
-        title: 'Alta Visibilidad',
-        links: [
-          { to: '/equipamiento/chalecos',      label: 'Chalecos' },
-          { to: '/equipamiento/ropa-av',       label: 'Ropa Reflectante' },
-          { to: '/equipamiento/cinturones',    label: 'Cinturones y Arneses' },
+          { to: '/categoria/dama', label: 'Todos' },
         ],
       },
     ],
@@ -180,43 +147,6 @@ export default function Header({ cartCount = 0 }) {
           ))}
         </nav>
 
-        {/* Icons */}
-        <div className="flex items-center gap-2 ml-auto">
-          <button
-            className="p-2 opacity-70 hover:opacity-100 transition-opacity"
-            style={{ color: 'var(--color-on-primary)' }}
-            aria-label="Buscar"
-          >
-            <span className="material-symbols-outlined">search</span>
-          </button>
-          <Link
-            to="/cuenta"
-            className="hidden md:flex p-2 opacity-70 hover:opacity-100 transition-opacity"
-            style={{ color: 'var(--color-on-primary)' }}
-            aria-label="Mi cuenta"
-          >
-            <span className="material-symbols-outlined">person</span>
-          </Link>
-          <Link
-            to="/carrito"
-            className="p-2 opacity-70 hover:opacity-100 transition-opacity relative"
-            style={{ color: 'var(--color-on-primary)' }}
-            aria-label="Carrito"
-          >
-            <span className="material-symbols-outlined">shopping_cart</span>
-            {cartCount > 0 && (
-              <span
-                className="absolute top-1 right-1 w-4 h-4 flex items-center justify-center rounded-full text-[10px] font-bold leading-none"
-                style={{
-                  backgroundColor: 'var(--color-secondary-container)',
-                  color: 'var(--color-on-secondary)',
-                }}
-              >
-                {cartCount}
-              </span>
-            )}
-          </Link>
-        </div>
       </div>
 
       {/* ── Mobile menu ── */}
